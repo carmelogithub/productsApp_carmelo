@@ -1,0 +1,7 @@
+{
+  "name": "productsApp_carmelo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
